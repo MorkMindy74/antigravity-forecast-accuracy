@@ -1,0 +1,11 @@
+flask
+flask-cors
+pandas
+numpy
+torch
+timesfm
+statsmodels
+scipy
+prophet
+pmdarima
+plotly
